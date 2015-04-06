@@ -1,1 +1,1 @@
-Welcome to the TrOpE wiki!
+Detalhes sobre o projeto.
