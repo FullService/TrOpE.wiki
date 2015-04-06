@@ -1,4 +1,4 @@
-Welcome to the TrOpE wiki!
+
 # Resumé em XML
 * http://xmlresume.sourceforge.net/
 # Redes Sociais focadas no Emprego
