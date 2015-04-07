@@ -1,1 +1,1 @@
-[Projeto](http://carlosdelfino.eti.br/TrOpE) | [Códio](https://github.com/carlosdelfino) | [Líder Técnico](http://carlosdelfino.eti.br) | [T.E.R](https://github.com/FullService/TrOpE/) 
+[Projeto](http://carlosdelfino.eti.br/TrOpE) | [Código](https://github.com/carlosdelfino) | [Líder Técnico](http://carlosdelfino.eti.br) | [T.E.R](https://github.com/FullService/TrOpE/) 
